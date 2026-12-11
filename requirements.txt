@@ -1,0 +1,5 @@
+ipykernel==7.4.0
+jupyterlab==4.6.7
+matplotlib==3.11.2
+numpy==2.3.5
+scikit-learn==1.10.0
